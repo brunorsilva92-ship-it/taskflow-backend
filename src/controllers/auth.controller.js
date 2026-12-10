@@ -25,7 +25,7 @@ const authController = {
                 { expiresIn: '8h' }
             );
 
-            return res.json({ token, usuario: { id: usuario.id, nome: usuario.nome } });
+            return res.json({ token, usuario: { id: usuario.id, nome: usuario.nome, email: usuario.email } });
         } catch (erro) {
             console.error('Erro ao realizar login:', erro);
             return res.status(500).json({ erro: 'Erro interno no servidor' });
